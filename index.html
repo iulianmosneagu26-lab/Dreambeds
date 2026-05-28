@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DreamBeds - Lenjerie 3D Premium</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <div class="logo">🌙 DreamBeds</div>
+  <nav>
+    <a href="#produse">Produse</a>
+    <a href="#design">Design 3D</a>
+    <a href="#contact">Contact</a>
+    <button onclick="openCart()">🛒 Coș (<span id="cartCount">0</span>)</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Lenjerie de pat 3D personalizată</h1>
+  <p>Alege designul sau încarcă poza ta</p>
+  <button onclick="document.getElementById('produse').scrollIntoView()">Vezi produse</button>
+</section>
+
+<section id="produse">
+  <h2>Produse</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Dream 3D Galaxy</h3>
+      <p>250 MDL</p>
+      <button onclick="addToCart('Galaxy 3D',250)">Adaugă în coș</button>
+    </div>
+
+    <div class="card">
+      <h3>Dream Rose Luxury</h3>
+      <p>280 MDL</p>
+      <button onclick="addToCart('Rose Luxury',280)">Adaugă în coș</button>
+    </div>
+
+    <div class="card">
+      <h3>Upload Design Personal</h3>
+      <input type="file"/>
+      <p>300 MDL</p>
+      <button onclick="addToCart('Custom Design',300)">Adaugă în coș</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="design">
+  <h2>Designer 3D (demo)</h2>
+  <p>Aici clientul își poate imagina designul</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Comenzi cu ramburs în Moldova (MDL)</p>
+</section>
+
+<div id="cart" class="cart">
+  <h2>Coș</h2>
+  <div id="cartItems"></div>
+  <p>Total: <span id="total">0</span> MDL</p>
+  <button onclick="checkout()">Trimite comandă</button>
+  <button onclick="closeCart()">Închide</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

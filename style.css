@@ -1,0 +1,78 @@
+body {
+  margin:0;
+  font-family: Arial;
+  background:#0b0b12;
+  color:white;
+}
+
+header {
+  display:flex;
+  justify-content:space-between;
+  padding:20px;
+  background:#111;
+  position:sticky;
+  top:0;
+}
+
+.logo {
+  font-size:20px;
+  font-weight:bold;
+  color:#b08cff;
+}
+
+nav a, nav button {
+  margin-left:10px;
+  color:white;
+  background:none;
+  border:none;
+  cursor:pointer;
+}
+
+.hero {
+  text-align:center;
+  padding:80px 20px;
+  background:linear-gradient(45deg,#1a1a2e,#16213e);
+}
+
+.hero button {
+  padding:10px 20px;
+  background:#b08cff;
+  border:none;
+  color:white;
+  cursor:pointer;
+}
+
+.grid {
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  padding:40px;
+  flex-wrap:wrap;
+}
+
+.card {
+  background:#1c1c2b;
+  padding:20px;
+  width:200px;
+  border-radius:10px;
+}
+
+.card button {
+  margin-top:10px;
+  width:100%;
+  padding:10px;
+  background:#b08cff;
+  border:none;
+  color:white;
+}
+
+.cart {
+  position:fixed;
+  right:0;
+  top:0;
+  width:300px;
+  height:100%;
+  background:#111;
+  padding:20px;
+  display:none;
+}
